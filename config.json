@@ -1,0 +1,6 @@
+{
+  "bankroll": 1000.0,
+  "min_edge": 0.03,
+  "kelly_fraction": 0.5,
+  "chat_id": null
+}
