@@ -1,0 +1,8 @@
+python-telegram-bot==20.5
+pybaseball
+statsapi
+requests
+apscheduler
+python-dotenv
+huggingface-hub
+pytz
