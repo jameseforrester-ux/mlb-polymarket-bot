@@ -1,0 +1,12 @@
+[Unit]
+Description=MLB Polymarket Edge Telegram Bot
+After=network.target
+
+[Service]
+WorkingDirectory=/root/mlb-polymarket-bot
+ExecStart=/root/mlb-polymarket-bot/venv/bin/python bot.py
+Restart=on-failure
+EnvironmentFile=/root/mlb-polymarket-bot/.env
+
+[Install]
+WantedBy=multi-user.target
